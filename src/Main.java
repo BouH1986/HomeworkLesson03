@@ -11,7 +11,7 @@ public class Main {
         System.out.println();
         while (true) {
             System.out.print("Введите год в формате yyyy: ");
-            int year = yearScanner.nextInt();
+            int year = scanner.nextInt();
             System.out.print("Введите количество дней   : ");
             int days = scanner.nextInt();
             if (year % 400 == 0) {
