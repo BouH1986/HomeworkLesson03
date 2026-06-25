@@ -13,7 +13,7 @@ public class Main {
             System.out.print("Введите год в формате yyyy: ");
             int year = yearScanner.nextInt();
             System.out.print("Введите количество дней   : ");
-            int days = daysScanner.nextInt();
+            int days = scanner.nextInt();
             if (year % 400 == 0) {
                 correctDays = 366;
             } else if (year % 100 == 0) {
