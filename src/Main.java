@@ -6,6 +6,9 @@ public class Main {
         Scanner daysScanner = new Scanner(System.in);
         int correctDays;
         int points = 0;
+        System.out.println("Игра \"Високосный год\"");
+        System.out.println("Угадайте количество дней в году!");
+        System.out.println();
         while (true) {
             System.out.print("Введите год в формате yyyy: ");
             int year = yearScanner.nextInt();
