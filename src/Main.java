@@ -2,8 +2,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner yearScanner = new Scanner(System.in);
-        Scanner daysScanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         int correctDays;
         int points = 0;
         System.out.println("Игра \"Високосный год\"");
